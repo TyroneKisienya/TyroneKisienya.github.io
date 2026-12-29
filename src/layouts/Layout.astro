@@ -10,7 +10,12 @@ const {title} = Astro.props;
         <title>{title}</title>
     </head>
     <body>
-        <header><a href="/">Tyrone Kisienya</a></header>
+        <header>
+            <a href="/">Tyrone Kisienya</a>
+        </header>
+        <header>
+            <a href="/projects/">Projects</a>
+        </header>
         <main><slot /></main>
         <footer><a href="https://github.com/TyroneKisienya">Github</a></footer>
     </body>
